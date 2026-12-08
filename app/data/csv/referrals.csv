@@ -1,0 +1,143 @@
+id,family_id,date,source,outcome,re_referral
+RF0140,F099,2024-09-30,Health,No further action,False
+RF0046,F032,2024-10-02,Police,No further action,False
+RF0092,F064,2024-10-07,Police,No further action,False
+RF0069,F046,2024-10-29,Housing,No further action,False
+RF0081,F056,2024-12-26,Self / family,No further action,False
+RF0096,F066,2025-01-20,Police,No further action,False
+RF0074,F051,2025-02-05,Police,No further action,False
+RF0019,F013,2025-03-07,School,Family Help (s17 CIN),False
+RF0021,F014,2025-03-26,LA services,Child Protection,False
+RF0073,F050,2025-03-29,Health,No further action,False
+RF0049,F033,2025-05-03,LA services,No further action,False
+RF0105,F071,2025-05-04,Health,No further action,False
+RF0030,F020,2025-05-14,Health,Child Protection,False
+RF0066,F045,2025-05-14,Police,No further action,False
+RF0077,F052,2025-05-15,LA services,No further action,False
+RF0024,F016,2025-05-19,Police,No further action,False
+RF0001,F001,2025-05-21,Health,Family Help (s17 CIN),False
+RF0076,F052,2025-05-27,Health,No further action,True
+RF0142,F100,2025-06-02,Housing,Family Help (Targeted),False
+RF0013,F009,2025-06-24,LA services,Early Support,False
+RF0062,F041,2025-06-24,Health,Early Support,False
+RF0132,F092,2025-06-27,Housing,No further action,False
+RF0018,F013,2025-07-04,Health,No further action,True
+RF0108,F073,2025-07-06,Housing,No further action,False
+RF0038,F027,2025-07-07,Police,No further action,False
+RF0056,F037,2025-08-03,Police,No further action,False
+RF0022,F015,2025-08-08,Health,Family Help (Targeted),False
+RF0067,F045,2025-08-16,Self / family,No further action,True
+RF0011,F008,2025-08-27,Housing,Child Protection,False
+RF0041,F028,2025-08-30,School,Child Protection,False
+RF0071,F048,2025-08-31,LA services,Family Help (s17 CIN),False
+RF0025,F016,2025-09-15,Police,Early Support,True
+RF0032,F021,2025-09-15,Self / family,Early Support,False
+RF0003,F002,2025-09-22,School,Family Help (Targeted),False
+RF0090,F063,2025-09-25,Police,Early Support,False
+RF0131,F091,2025-09-29,Housing,Early Support,False
+RF0078,F052,2025-09-30,Anonymous / other,Child Protection,True
+RF0035,F024,2025-10-14,LA services,Family Help (s17 CIN),False
+RF0064,F043,2025-10-17,School,Child Protection,False
+RF0124,F084,2025-10-18,Housing,No further action,False
+RF0135,F094,2025-10-24,School,Family Help (Targeted),False
+RF0002,F002,2025-10-27,LA services,No further action,True
+RF0138,F096,2025-10-28,Police,Family Help (Targeted),False
+RF0113,F076,2025-11-03,Health,Family Help (Targeted),False
+RF0040,F028,2025-11-05,School,No further action,True
+RF0093,F064,2025-11-09,Housing,Family Help (Targeted),False
+RF0118,F081,2025-11-13,School,No further action,False
+RF0004,F003,2025-11-16,LA services,No further action,False
+RF0015,F011,2025-11-16,Health,Family Help (s17 CIN),False
+RF0016,F012,2025-11-23,Police,Early Support,False
+RF0052,F035,2025-11-24,Police,No further action,False
+RF0120,F082,2025-11-25,Health,Family Help (Targeted),False
+RF0036,F025,2025-11-28,Police,Family Help (s17 CIN),False
+RF0006,F005,2025-11-29,Health,No further action,False
+RF0048,F033,2025-12-01,Health,No further action,True
+RF0034,F023,2025-12-03,Housing,Child Protection,False
+RF0102,F069,2025-12-03,School,No further action,False
+RF0055,F036,2025-12-06,Police,Family Help (s17 CIN),False
+RF0134,F093,2025-12-08,Health,Child Protection,False
+RF0037,F026,2025-12-11,LA services,Family Help (Targeted),False
+RF0087,F060,2025-12-13,Housing,Early Support,False
+RF0058,F038,2025-12-16,Health,Child Protection,False
+RF0125,F084,2025-12-17,Health,Child Protection,True
+RF0065,F044,2025-12-21,Health,Family Help (Targeted),False
+RF0119,F081,2025-12-23,LA services,Family Help (s17 CIN),True
+RF0089,F062,2025-12-31,School,Family Help (Targeted),False
+RF0123,F083,2026-01-01,School,Family Help (Targeted),False
+RF0117,F080,2026-01-07,LA services,Family Help (Targeted),False
+RF0075,F051,2026-01-08,Anonymous / other,Early Support,True
+RF0017,F013,2026-01-13,Health,No further action,True
+RF0139,F098,2026-01-18,Health,Family Help (s17 CIN),False
+RF0106,F071,2026-01-29,Health,Family Help (Targeted),True
+RF0070,F047,2026-02-01,Health,Family Help (Targeted),False
+RF0137,F095,2026-02-03,Anonymous / other,Family Help (Targeted),False
+RF0091,F064,2026-02-10,Housing,No further action,True
+RF0057,F037,2026-02-14,LA services,Family Help (s17 CIN),True
+RF0072,F049,2026-02-17,Health,Family Help (Targeted),False
+RF0133,F092,2026-02-21,Housing,Family Help (s17 CIN),True
+RF0110,F074,2026-03-02,Health,Early Support,False
+RF0047,F032,2026-03-05,School,Child Protection,False
+RF0010,F008,2026-03-06,Police,No further action,True
+RF0007,F005,2026-03-08,LA services,Child Protection,True
+RF0051,F034,2026-03-11,School,Early Support,False
+RF0114,F078,2026-03-13,School,No further action,False
+RF0063,F042,2026-03-15,Police,Family Help (s17 CIN),False
+RF0095,F065,2026-03-15,Police,Family Help (s17 CIN),False
+RF0080,F055,2026-03-20,LA services,Family Help (s17 CIN),False
+RF0014,F010,2026-03-21,Police,Early Support,False
+RF0136,F094,2026-03-24,Housing,No further action,True
+RF0129,F088,2026-03-26,Police,Family Help (Targeted),False
+RF0008,F006,2026-03-30,School,Family Help (s17 CIN),False
+RF0029,F019,2026-04-04,Health,Early Support,False
+RF0115,F078,2026-04-05,Health,Family Help (Targeted),True
+RF0050,F033,2026-04-07,Health,Early Support,True
+RF0031,F021,2026-04-11,LA services,No further action,True
+RF0045,F031,2026-04-14,LA services,Early Support,False
+RF0082,F056,2026-04-18,Health,No further action,False
+RF0122,F083,2026-04-20,School,No further action,True
+RF0130,F090,2026-04-22,Police,Family Help (s17 CIN),False
+RF0098,F067,2026-04-25,LA services,No further action,False
+RF0127,F086,2026-04-26,Health,Family Help (Targeted),False
+RF0094,F065,2026-04-28,Police,No further action,True
+RF0009,F007,2026-05-05,Police,No further action,False
+RF0005,F004,2026-05-11,School,Family Help (s17 CIN),False
+RF0060,F039,2026-05-12,Housing,Early Support,False
+RF0109,F073,2026-05-15,LA services,Family Help (s17 CIN),True
+RF0099,F067,2026-05-17,LA services,Family Help (Targeted),True
+RF0101,F069,2026-05-17,Housing,No further action,True
+RF0088,F062,2026-05-24,School,No further action,True
+RF0111,F075,2026-05-24,Health,Family Help (s17 CIN),False
+RF0027,F018,2026-05-25,Health,Early Support,False
+RF0033,F022,2026-05-25,Housing,No further action,False
+RF0053,F035,2026-05-28,School,No further action,True
+RF0068,F045,2026-05-28,Police,Child Protection,True
+RF0059,F039,2026-06-05,Health,No further action,True
+RF0083,F056,2026-06-13,Housing,Early Support,True
+RF0039,F027,2026-06-19,LA services,Family Help (Targeted),True
+RF0097,F066,2026-06-25,LA services,Family Help (s17 CIN),False
+RF0079,F054,2026-07-07,Health,Early Support,False
+RF0112,F076,2026-07-08,Self / family,No further action,True
+RF0085,F058,2026-07-09,School,Family Help (s17 CIN),False
+RF0086,F059,2026-07-16,Police,Early Support,False
+RF0020,F014,2026-07-22,Police,No further action,False
+RF0103,F069,2026-07-30,LA services,Early Support,True
+RF0012,F009,2026-08-09,LA services,No further action,False
+RF0107,F072,2026-08-12,Police,Early Support,False
+RF0042,F029,2026-08-13,Police,No further action,False
+RF0061,F041,2026-08-15,Police,No further action,False
+RF0044,F030,2026-08-17,LA services,Family Help (s17 CIN),False
+RF0023,F015,2026-08-21,Health,No further action,True
+RF0028,F019,2026-09-01,Health,No further action,True
+RF0054,F035,2026-09-01,Health,Family Help (Targeted),True
+RF0121,F082,2026-09-22,Police,No further action,True
+RF0026,F017,2026-09-24,School,Child Protection,False
+RF0141,F099,2026-09-25,Housing,Family Help (s17 CIN),False
+RF0100,F068,2026-09-30,Health,Early Support,False
+RF0116,F079,2026-10-01,Police,Early Support,False
+RF0043,F029,2026-10-07,School,No further action,True
+RF0104,F070,2026-10-09,Housing,Child Protection,False
+RF0084,F057,2026-10-12,Police,Family Help (Targeted),False
+RF0128,F087,2026-10-20,School,Early Support,False
+RF0126,F085,2026-10-21,Housing,Family Help (Targeted),False

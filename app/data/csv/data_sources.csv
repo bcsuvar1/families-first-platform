@@ -1,0 +1,23 @@
+id,name,domain,owner,refresh,phase,dsa_status,match_rate,last_refresh,signals
+DS01,Liquidlogic (case records & episodes),Children's Services,RBG Children's Services,Daily,1,In place,99.2,2026-12-07,0
+DS02,Early Help Module (EHM),Children's Services,RBG Children's Services,Daily,1,In place,98.6,2026-12-07,0
+DS03,Tenancy & Revenue (Northgate),Housing,RBG Housing,Daily,1,In place,94.1,2026-12-07,55
+DS04,TA Management System,Housing,RBG Housing Options,Daily,1,In place,91.8,2026-12-07,67
+DS05,Housing Options (Jigsaw),Housing,RBG Housing Options,Weekly,1,Draft,89.5,2026-12-02,21
+DS06,School MIS / Education Management System,Education,RBG Education & Schools,Daily,1,In place,96.7,2026-12-07,101
+DS07,School DSL / MASH,Education,Schools via MASH,Real time,1,In place,92.3,2026-12-08,121
+DS08,MET Police (CRIS / Operation Encompass),Police,Metropolitan Police,Real time,2,In place,86.4,2026-12-08,64
+DS09,MET Police (Merlin),Police,Metropolitan Police,Daily,2,Draft,84.0,2026-12-07,5
+DS10,DWP / Jobcentre Plus,Welfare,Department for Work & Pensions,Monthly,2,Draft,81.2,2026-11-28,27
+DS11,LIFT (Policy in Practice),Welfare,RBG Financial Inclusion,Monthly,2,In place,93.5,2026-11-22,30
+DS12,GP / Child Health Information System,Health,SEL ICB / CHIS,Weekly,2,Draft,88.9,2026-12-04,24
+DS13,GP / Oxleas NHS,Health,Oxleas NHS FT / SEL ICB,Weekly,2,Not started,79.4,2026-12-05,57
+DS14,Oxleas Perinatal,Health,Oxleas NHS FT,Weekly,2,Not started,80.1,2026-12-06,12
+DS15,NHS A&E (Queen Elizabeth Hospital),Health,Lewisham & Greenwich NHS Trust,Daily,2,Draft,83.7,2026-12-07,47
+DS16,0-19 Health Service (SystmOne),Health,0-19 Health Service,Weekly,2,Draft,90.2,2026-12-05,28
+DS17,CAMHS (Oxleas),Health,Oxleas NHS FT,Weekly,2,Not started,82.5,2026-12-06,4
+DS18,Drug & Alcohol Service,Health,Commissioned provider,Monthly,2,Not started,77.8,2026-11-11,14
+DS19,MET Police / Adolescent Safeguarding,Police,Met Police / RBG,Weekly,2,Draft,85.0,2026-12-03,1
+DS20,Liquidlogic (LCS),Children's Services,RBG MASH (contacts),Real time,1,In place,99.0,2026-12-08,63
+DS21,Family Hubs attendance,Early Years,Best Start Family Hubs,Weekly,1,In place,95.5,2026-12-06,0
+DS22,HR & Payroll (workforce),Workforce,RBG HR,Monthly,1,In place,100.0,2026-11-25,0

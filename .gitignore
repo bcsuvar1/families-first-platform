@@ -1,0 +1,9 @@
+# Client source documents stay off the public repo
+*.docx
+*.pdf
+*.pptx
+*.xlsx
+~$*
+__pycache__/
+.DS_Store
+desktop.ini

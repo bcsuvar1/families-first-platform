@@ -1,0 +1,24 @@
+id,name,lat,lng,deprivation_weight
+W01,Abbey Wood,51.4885,0.12,7
+W02,Blackheath Westcombe,51.4735,0.016,2
+W03,Charlton Hornfair,51.479,0.0405,4
+W04,Charlton Village & Riverside,51.488,0.037,4
+W05,East Greenwich,51.4855,0.006,3
+W06,Eltham Page,51.449,0.046,5
+W07,Eltham Park & Progress,51.4575,0.064,2
+W08,Eltham Town & Avery Hill,51.4475,0.072,2
+W09,Greenwich Creekside,51.4785,-0.0195,4
+W10,Greenwich Park,51.477,-0.001,1
+W11,Greenwich Peninsula,51.497,0.006,3
+W12,Kidbrooke Park,51.46,0.036,2
+W13,Kidbrooke Village & Sutcliffe,51.4625,0.024,3
+W14,Middle Park & Horn Park,51.443,0.029,5
+W15,"Mottingham, Coldharbour & New Eltham",51.4355,0.056,4
+W16,Plumstead & Glyndon,51.4845,0.085,7
+W17,Plumstead Common,51.4765,0.088,5
+W18,Shooters Hill,51.4685,0.068,3
+W19,Thamesmead Moorings,51.4975,0.099,7
+W20,West Thamesmead,51.503,0.116,6
+W21,Woolwich Arsenal,51.4925,0.07,7
+W22,Woolwich Common,51.479,0.059,6
+W23,Woolwich Dockyard,51.491,0.054,6

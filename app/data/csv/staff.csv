@@ -1,0 +1,33 @@
+id,name,role,team,service,capacity
+S01,Liam Carter,Family Help Practitioner,Family Help - East,Family Help,18
+S02,Precious Oduya,Family Help Practitioner,Family Help - East,Family Help,18
+S03,Hannah Reeves,Family Help Social Worker,Family Help - West,Family Help,16
+S04,Kwesi Ampofo,Family Help Social Worker,Family Help - West,Family Help,16
+S05,Sophie Lang,Family Help Social Worker,Family Help - South,Family Help,16
+S06,Daniel Okoro,Family Help Practitioner,Family Help - South,Family Help,18
+S07,Rachel Tsang,Senior Practitioner,Family Help - East,Family Help,12
+S08,Martina Kovacs,Child Protection Social Worker,MACPT,MACPT,14
+S09,James Whitfield,Child Protection Social Worker,MACPT,MACPT,14
+S10,Aisha Bello,Child Protection Social Worker,MACPT,MACPT,14
+S11,Tom Nolan,Adolescent Safeguarding Practitioner,Adolescent Safeguarding,Adolescent Safeguarding,12
+S12,Zainab Hussain,Adolescent Safeguarding Practitioner,Adolescent Safeguarding,Adolescent Safeguarding,12
+S13,Grace Mensah,FGDM Coordinator,Family Group Decision Making,FGDM,20
+S14,Owen Price,FGDM Coordinator,Family Group Decision Making,FGDM,20
+S15,Nadia Rahman,MASH Social Worker,MASH / Front Door,MASH,25
+S16,Chris Doyle,MASH Police Liaison (DC),MASH / Front Door,Police,30
+S17,Helen Booth,Housing Officer (Tenancy Sustainment),Housing Services,Housing,30
+S18,Femi Adebayo,Housing Officer (Rent & Income),Housing Services,Housing,30
+S19,Lucy Graham,Temporary Accommodation Officer,Housing Options & TA,Housing,30
+S20,Dev Sharma,Housing Options Officer,Housing Options & TA,Housing,30
+S21,Joanne Pike,Health Visitor,0-19 Health Service,Health,25
+S22,Mei Lin,Health Visitor,0-19 Health Service,Health,25
+S23,Sarah Quinn,School Nurse,0-19 Health Service,Health,25
+S24,Dr Ruth Ellis,GP Safeguarding Lead,Primary Care (SEL ICB),Health,40
+S25,Imogen Hart,Perinatal Mental Health Nurse,Oxleas Perinatal Team,Health,20
+S26,Mark Adeleke,Education Welfare Officer,Attendance & Inclusion,Education,30
+S27,Bethany Cole,Education Welfare Officer,Attendance & Inclusion,Education,30
+S28,Paul Novak,Jobcentre Plus Partnership Manager,DWP Greenwich,Welfare,40
+S29,Kerry Walsh,LIFT Financial Inclusion Adviser,Financial Inclusion (LIFT),Welfare,40
+S30,Amara Nwosu,IDVA (Domestic Abuse Advocate),Domestic Abuse Service,Domestic Abuse,20
+S31,Gareth Lloyd,Adult Mental Health Practitioner,Oxleas Adult MH,Adult Health,25
+S32,Siobhan Burke,Substance Misuse Worker,Greenwich Drug & Alcohol Service,Adult Health,25

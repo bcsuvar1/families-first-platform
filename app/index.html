@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Families First Data Platform - Greenwich (prototype)</title>
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">FF</div>
+      <div>
+        <div class="brand-title">Families First</div>
+        <div class="brand-sub">Greenwich data platform</div>
+      </div>
+    </div>
+    <nav class="nav" id="nav">
+      <div class="nav-group">Oversight</div>
+      <a href="#/overview" data-route="overview"><span class="ico">▦</span>KPI overview</a>
+      <a href="#/map" data-route="map"><span class="ico">◎</span>Borough map</a>
+      <div class="nav-group">Prevention</div>
+      <a href="#/priorities" data-route="priorities"><span class="ico">▲</span>Prioritisation<span class="nav-count" id="nav-rec"></span></a>
+      <a href="#/actions" data-route="actions"><span class="ico">☰</span>Support actions<span class="nav-count" id="nav-overdue"></span></a>
+      <a href="#/matrix" data-route="matrix"><span class="ico">▤</span>Risk matrix &amp; rules</a>
+      <div class="nav-group">Cases</div>
+      <a href="#/families" data-route="families"><span class="ico">⌂</span>Family register</a>
+      <a href="#/family" data-route="family" id="nav-family" class="hidden"><span class="ico">◉</span><span id="nav-family-label">Family</span></a>
+      <div class="nav-group">Platform</div>
+      <a href="#/data" data-route="data"><span class="ico">⛁</span>Data &amp; governance</a>
+    </nav>
+    <div class="sidebar-foot">
+      <div class="synthetic-pill">SYNTHETIC DATA</div>
+      <p>Prototype for discussion. Every family, person, address, school and event is fictional.</p>
+      <button class="link-btn" id="reset-demo">Reset demo changes</button>
+    </div>
+  </aside>
+  <div class="main-wrap">
+    <header class="topbar">
+      <div class="topbar-title" id="page-title">Overview</div>
+      <div class="topbar-right">
+        <label class="viewas">Viewing as
+          <select id="view-as"></select>
+        </label>
+        <div class="asof" id="asof"></div>
+      </div>
+    </header>
+    <main id="main" class="main" tabindex="-1"></main>
+  </div>
+</div>
+<div id="tooltip" class="tooltip" role="tooltip"></div>
+<div id="drawer" class="drawer" aria-hidden="true"><div class="drawer-inner" id="drawer-inner"></div></div>
+<div id="drawer-scrim" class="drawer-scrim"></div>
+
+<script src="vendor/leaflet.js"></script>
+<script src="data/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/network.js"></script>
+<script src="js/views-overview.js"></script>
+<script src="js/views-priorities.js"></script>
+<script src="js/views-actions.js"></script>
+<script src="js/views-family.js"></script>
+<script src="js/views-other.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

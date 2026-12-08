@@ -1,0 +1,11 @@
+person_id,families,kind
+P0472,"[""F081"", ""F049""]",Parent in two households
+P0066,"[""F013"", ""F061""]",Parent in two households
+P0014,"[""F004"", ""F076""]",Parent in two households
+P0195,"[""F035"", ""F007""]",Parent in two households
+P0067,"[""F013"", ""F016""]",Partner with DA history in another family
+P0090,"[""F017"", ""F063""]",Partner with DA history in another family
+P0118,"[""F021"", ""F085""]",Partner with DA history in another family
+P0007,"[""F002"", ""F093""]",Shared grandparent (kinship network)
+P0011,"[""F003"", ""F096""]",Shared grandparent (kinship network)
+P0021,"[""F005"", ""F019""]",Shared grandparent (kinship network)

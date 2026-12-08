@@ -1,0 +1,798 @@
+id,family_id,person_id,date,type,label,domain,source,detail
+E00102,F014,P0071,2024-12-08,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Verbal argument, children present"
+E00106,F014,P0070,2024-12-17,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £517
+E00142,F020,P0111,2025-01-03,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00105,F014,P0072,2025-01-12,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Burn (minor)
+E00789,F100,P0580,2025-01-19,HSG_NOSP,Notice of Seeking Possession served,Housing,Tenancy & Revenue (Northgate),
+E00235,F032,P0178,2025-02-06,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 16 times in last 4 weeks
+E00140,F020,P0107,2025-02-10,HLT_PERINATAL,Perinatal mental health referral,Health,Oxleas Perinatal,
+E00643,F085,P0493,2025-02-13,HSG_TA_MOVE,TA move / out-of-borough placement,Housing,TA Management System,Moved to Barking & Dagenham (out of borough)
+E00492,F065,P0375,2025-02-18,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00465,F061,P0357,2025-02-23,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00436,F058,P0331,2025-03-02,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 8 times in last 4 weeks
+E00301,F041,P0231,2025-03-04,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00390,F052,P0292,2025-03-05,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00136,F019,P0102,2025-03-11,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 13 times in last 4 weeks
+E00201,F027,P0149,2025-03-11,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00573,F075,P0437,2025-03-11,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Third-party call, no crime recorded"
+E00126,F017,P0091,2025-03-15,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Head injury - fall
+E00072,F009,P0043,2025-03-19,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),"Arrears £1,800 (16 weeks)"
+E00557,F073,P0425,2025-03-21,EDU_SUSP,Suspension,Education,Education Management System,
+E00511,F067,P0385,2025-03-25,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 19 times in last 4 weeks
+E00556,F073,P0425,2025-03-26,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 72.5% this term
+E00451,F060,P0345,2025-04-01,HSG_HOMELESS,Homelessness application,Housing,Housing Options (Jigsaw),
+E00415,F055,P0310,2025-04-03,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00109,F015,P0077,2025-04-08,HLT_PERINATAL,Perinatal mental health referral,Health,Oxleas Perinatal,
+E00187,F025,P0139,2025-04-08,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),"Arrears £1,000 (16 weeks)"
+E00066,F008,P0039,2025-04-16,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00605,F080,P0463,2025-04-20,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £211
+E00073,F009,P0045,2025-04-21,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00104,F014,P0074,2025-04-21,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00450,F060,P0345,2025-04-23,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),"Arrears £1,050 (15 weeks)"
+E00589,F078,P0452,2025-04-23,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00580,F077,P0447,2025-04-24,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00788,F100,P0580,2025-05-02,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Third-party call, no crime recorded"
+E00477,F063,P0366,2025-05-09,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00044,F005,P0020,2025-05-15,HLT_IMMS,Missed childhood immunisations,Health,GP / Child Health Information System,Pre-school booster overdue
+E00376,F050,P0280,2025-05-16,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 87.9% this term
+E00481,F063,P0365,2025-05-19,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00319,F043,P0242,2025-05-20,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 90.5% this term
+E00366,F048,P0269,2025-05-20,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00050,F006,P0026,2025-05-23,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00510,F067,P0383,2025-05-25,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00512,F067,P0383,2025-05-26,WEL_JOBLOSS,Job loss / new Universal Credit claim,Welfare,DWP / Jobcentre Plus,
+E00745,F096,P0562,2025-05-26,POL_MISSING,Child reported missing,Police,MET Police (Merlin),"Missing overnight, returned after 35 hrs"
+E00787,F100,P0582,2025-05-26,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 75.4% this term
+E00478,F063,P0367,2025-06-02,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00755,F097,P0568,2025-06-02,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00101,F014,P0070,2025-06-05,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Assault reported, partner arrested"
+E00397,F053,P0298,2025-06-05,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 18 times in last 4 weeks
+E00007,F001,P0002,2025-06-06,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00335,F045,P0253,2025-06-09,EDU_SEVERE,Severe absence (<50% attendance),Education,School MIS / Education Management System,Attendance 34.8% this term
+E00765,F098,P0573,2025-06-10,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00544,F072,P0416,2025-06-11,HLT_PERINATAL,Perinatal mental health referral,Health,Oxleas Perinatal,
+E00387,F051,P0287,2025-06-13,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00585,F078,P0452,2025-06-13,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00294,F040,P0224,2025-06-23,HLT_IMMS,Missed childhood immunisations,Health,GP / Child Health Information System,MMR1 overdue
+E00067,F008,P0037,2025-06-25,HSG_NOSP,Notice of Seeking Possession served,Housing,Tenancy & Revenue (Northgate),
+E00094,F013,P0068,2025-06-25,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00322,F043,P0242,2025-06-25,EDU_SUSP,Suspension,Education,Education Management System,
+E00747,F096,P0563,2025-06-25,EDU_SEVERE,Severe absence (<50% attendance),Education,School MIS / Education Management System,Attendance 45.6% this term
+E00702,F092,P0539,2025-06-29,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 89.6% this term
+E00284,F038,P0215,2025-06-30,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 16 times in last 4 weeks
+E00320,F043,P0242,2025-06-30,EDU_SEVERE,Severe absence (<50% attendance),Education,School MIS / Education Management System,Attendance 44.7% this term
+E00627,F082,P0481,2025-07-03,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00367,F048,P0270,2025-07-05,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 9 times in last 4 weeks
+E00624,F082,P0479,2025-07-09,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00318,F043,P0241,2025-07-12,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00679,F090,P0524,2025-07-12,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00103,F014,P0070,2025-07-13,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £408
+E00119,F016,P0084,2025-07-15,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00068,F008,P0039,2025-07-18,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Head injury - fall
+E00626,F082,P0482,2025-07-21,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00022,F003,P0010,2025-07-22,EDU_PEX,Permanent exclusion,Education,Education Management System,
+E00065,F008,P0039,2025-07-31,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00724,F094,P0548,2025-08-01,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00704,F092,P0536,2025-08-03,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00108,F015,P0080,2025-08-06,HLT_IMMS,Missed childhood immunisations,Health,GP / Child Health Information System,MMR1 overdue
+E00317,F043,P0242,2025-08-06,EDU_SUSP,Suspension,Education,Education Management System,
+E00692,F091,P0530,2025-08-06,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),Arrears £700 (17 weeks)
+E00091,F012,P0063,2025-08-07,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Ingestion of medication
+E00155,F021,P0118,2025-08-07,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Third-party call, no crime recorded"
+E00267,F036,P0200,2025-08-07,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00429,F057,P0325,2025-08-08,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00529,F070,P0405,2025-08-11,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00723,F094,P0548,2025-08-12,HSG_HOMELESS,Homelessness application,Housing,Housing Options (Jigsaw),
+E00021,F003,P0010,2025-08-13,POL_EFH,Exploitation / extra-familial harm concern,Police,MET Police / Adolescent Safeguarding,Found with older peers in county lines location
+E00010,F002,P0006,2025-08-21,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 14 times in last 4 weeks
+E00177,F023,P0129,2025-08-21,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00441,F059,P0341,2025-08-23,EDU_SEVERE,Severe absence (<50% attendance),Education,School MIS / Education Management System,Attendance 29.8% this term
+E00602,F080,P0463,2025-08-23,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £306
+E00636,F084,P0491,2025-08-24,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00630,F083,P0488,2025-08-26,HLT_IMMS,Missed childhood immunisations,Health,GP / Child Health Information System,6-in-1 dose 3 overdue
+E00756,F097,P0567,2025-08-28,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00207,F027,P0148,2025-08-29,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00110,F015,P0080,2025-08-30,HLT_IMMS,Missed childhood immunisations,Health,GP / Child Health Information System,Pre-school booster overdue
+E00310,F042,P0234,2025-09-01,HSG_HOMELESS,Homelessness application,Housing,Housing Options (Jigsaw),
+E00715,F093,P0546,2025-09-03,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00558,F073,P0423,2025-09-04,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00634,F084,P0492,2025-09-04,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00012,F002,P0006,2025-09-08,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Fracture - wrist
+E00618,F081,P0474,2025-09-12,HLT_IMMS,Missed childhood immunisations,Health,GP / Child Health Information System,Pre-school booster overdue
+E00116,F016,P0085,2025-09-13,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00716,F093,P0544,2025-09-15,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 68.6% this term
+E00180,F024,P0134,2025-09-18,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00268,F036,P0198,2025-09-19,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Verbal argument, children present"
+E00302,F041,P0231,2025-09-19,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Fracture - wrist
+E00285,F038,P0214,2025-09-20,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Fracture - wrist
+E00601,F080,P0463,2025-09-21,HSG_NOSP,Notice of Seeking Possession served,Housing,Tenancy & Revenue (Northgate),
+E00480,F063,P0367,2025-09-23,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00042,F005,P0020,2025-09-24,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00677,F090,P0524,2025-09-25,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Assault reported, partner arrested"
+E00488,F064,P0371,2025-09-26,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00691,F091,P0531,2025-09-26,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00365,F048,P0270,2025-09-27,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00188,F025,P0139,2025-09-28,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),Arrears £800 (13 weeks)
+E00619,F081,P0473,2025-09-28,EDU_SEVERE,Severe absence (<50% attendance),Education,School MIS / Education Management System,Attendance 45.1% this term
+E00332,F045,P0253,2025-10-01,EDU_CME,Child missing education,Education,Education Management System,
+E00084,F011,P0057,2025-10-02,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00266,F036,P0197,2025-10-02,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),"Arrears £1,450 (19 weeks)"
+E00327,F044,P0247,2025-10-02,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00378,F050,P0278,2025-10-07,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00537,F071,P0414,2025-10-07,HLT_IMMS,Missed childhood immunisations,Health,GP / Child Health Information System,MMR1 overdue
+E00117,F016,P0083,2025-10-08,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00749,F096,P0562,2025-10-08,POL_MISSING,Child reported missing,Police,MET Police (Merlin),"Missing overnight, returned after 14 hrs"
+E00164,F022,P0122,2025-10-09,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00637,F084,P0492,2025-10-09,HLT_IMMS,Missed childhood immunisations,Health,GP / Child Health Information System,Pre-school booster overdue
+E00466,F061,P0356,2025-10-10,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00509,F067,P0383,2025-10-10,WEL_SANCTION,UC sanction or benefit cap applied,Welfare,DWP / Jobcentre Plus,UC sanction - missed commitment
+E00089,F012,P0062,2025-10-13,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Head injury - fall
+E00314,F042,P0234,2025-10-13,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00496,F065,P0375,2025-10-13,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00617,F081,P0473,2025-10-15,EDU_SEVERE,Severe absence (<50% attendance),Education,School MIS / Education Management System,Attendance 46.8% this term
+E00625,F082,P0479,2025-10-15,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00671,F089,P0517,2025-10-15,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00086,F011,P0055,2025-10-16,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00270,F036,P0197,2025-10-17,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00118,F016,P0085,2025-10-19,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Burn (minor)
+E00176,F023,P0129,2025-10-19,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00269,F036,P0197,2025-10-19,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),Arrears £550 (11 weeks)
+E00354,F047,P0264,2025-10-20,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 69.8% this term
+E00489,F064,P0371,2025-10-20,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 13 times in last 4 weeks
+E00746,F096,P0563,2025-10-20,EDU_PEX,Permanent exclusion,Education,Education Management System,
+E00714,F093,P0545,2025-10-21,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 13 times in last 4 weeks
+E00771,F098,P0573,2025-10-21,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00153,F021,P0116,2025-10-22,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),Arrears £500 (14 weeks)
+E00202,F027,P0149,2025-10-22,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Assault reported, partner arrested"
+E00616,F081,P0473,2025-10-24,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 75.2% this term
+E00764,F098,P0571,2025-10-25,HSG_NOSP,Notice of Seeking Possession served,Housing,Tenancy & Revenue (Northgate),
+E00766,F098,P0571,2025-10-25,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00646,F085,P0493,2025-10-26,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00495,F065,P0375,2025-10-27,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Assault reported, partner arrested"
+E00767,F098,P0571,2025-10-28,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Verbal argument, children present"
+E00311,F042,P0234,2025-10-30,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),Arrears £800 (12 weeks)
+E00736,F095,P0554,2025-10-31,HSG_HOMELESS,Homelessness application,Housing,Housing Options (Jigsaw),
+E00090,F012,P0063,2025-11-01,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00748,F096,P0562,2025-11-01,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Fracture - wrist
+E00796,F063,P0090,2025-11-05,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Historic incident, perpetrator now in household of FF-017"
+E00254,F035,P0196,2025-11-06,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00768,F098,P0571,2025-11-06,HSG_HOMELESS,Homelessness application,Housing,Housing Options (Jigsaw),
+E00449,F060,P0345,2025-11-07,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00388,F051,P0287,2025-11-08,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00281,F037,P0206,2025-11-10,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Assault reported, partner arrested"
+E00389,F051,P0287,2025-11-10,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Ingestion of medication
+E00083,F011,P0057,2025-11-11,HLT_IMMS,Missed childhood immunisations,Health,GP / Child Health Information System,Pre-school booster overdue
+E00173,F023,P0128,2025-11-11,HSG_NOSP,Notice of Seeking Possession served,Housing,Tenancy & Revenue (Northgate),
+E00326,F044,P0244,2025-11-13,WEL_JOBLOSS,Job loss / new Universal Credit claim,Welfare,DWP / Jobcentre Plus,
+E00738,F095,P0554,2025-11-15,HSG_HOMELESS,Homelessness application,Housing,Housing Options (Jigsaw),
+E00078,F010,P0048,2025-11-16,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00538,F071,P0412,2025-11-16,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00053,F006,P0024,2025-11-17,HSG_NOSP,Notice of Seeking Possession served,Housing,Tenancy & Revenue (Northgate),
+E00085,F011,P0057,2025-11-17,HLT_IMMS,Missed childhood immunisations,Health,GP / Child Health Information System,MMR1 overdue
+E00412,F055,P0310,2025-11-18,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00175,F023,P0128,2025-11-19,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00257,F035,P0194,2025-11-21,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00530,F070,P0409,2025-11-21,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00735,F095,P0554,2025-11-21,HSG_NOSP,Notice of Seeking Possession served,Housing,Tenancy & Revenue (Northgate),
+E00718,F093,P0543,2025-11-25,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 74.3% this term
+E00398,F053,P0295,2025-11-27,HSG_TA_MOVE,TA move / out-of-borough placement,Housing,TA Management System,Moved to Dartford (out of borough)
+E00353,F047,P0264,2025-11-29,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 11 times in last 4 weeks
+E00189,F025,P0139,2025-12-01,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £507
+E00309,F042,P0235,2025-12-01,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Verbal argument, children present"
+E00493,F065,P0375,2025-12-04,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00620,F081,P0473,2025-12-04,EDU_CME,Child missing education,Education,Education Management System,
+E00705,F092,P0536,2025-12-05,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),"Arrears £1,250 (10 weeks)"
+E00780,F099,P0574,2025-12-05,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00240,F033,P0184,2025-12-06,WEL_JOBLOSS,Job loss / new Universal Credit claim,Welfare,DWP / Jobcentre Plus,
+E00154,F021,P0116,2025-12-07,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Verbal argument, children present"
+E00386,F051,P0286,2025-12-09,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),Breach of non-molestation order
+E00174,F023,P0128,2025-12-10,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00494,F065,P0378,2025-12-10,HLT_IMMS,Missed childhood immunisations,Health,GP / Child Health Information System,Pre-school booster overdue
+E00654,F086,P0500,2025-12-11,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 14 times in last 4 weeks
+E00769,F098,P0572,2025-12-12,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Burn (minor)
+E00566,F074,P0434,2025-12-13,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00364,F048,P0270,2025-12-15,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00233,F032,P0180,2025-12-16,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00371,F049,P0276,2025-12-18,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00491,F065,P0376,2025-12-21,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 16 times in last 4 weeks
+E00040,F005,P0020,2025-12-24,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Head injury - fall
+E00052,F006,P0024,2025-12-27,HSG_TA_MOVE,TA move / out-of-borough placement,Housing,TA Management System,Moved to Bexley (out of borough)
+E00333,F045,P0252,2025-12-27,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 83.9% this term
+E00700,F092,P0539,2025-12-27,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 8 times in last 4 weeks
+E00645,F085,P0496,2025-12-28,HLT_IMMS,Missed childhood immunisations,Health,GP / Child Health Information System,MMR1 overdue
+E00778,F099,P0577,2025-12-28,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 13 times in last 4 weeks
+E00324,F044,P0245,2025-12-29,HLT_SUBSTANCE,Adult substance misuse referral,Health,Drug & Alcohol Service,
+E00490,F064,P0371,2025-12-29,HLT_IMMS,Missed childhood immunisations,Health,GP / Child Health Information System,6-in-1 dose 3 overdue
+E00567,F074,P0435,2025-12-29,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00628,F082,P0480,2025-12-30,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),Breach of non-molestation order
+E00133,F018,P0097,2026-01-01,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00577,F076,P0443,2026-01-01,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 11 times in last 4 weeks
+E00588,F078,P0451,2026-01-01,HLT_PERINATAL,Perinatal mental health referral,Health,Oxleas Perinatal,
+E00008,F001,P0002,2026-01-02,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),Breach of non-molestation order
+E00193,F026,P0144,2026-01-02,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £494
+E00632,F084,P0489,2026-01-03,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00323,F044,P0244,2026-01-04,WEL_SANCTION,UC sanction or benefit cap applied,Welfare,DWP / Jobcentre Plus,Benefit cap applied (-£79/wk)
+E00539,F071,P0414,2026-01-04,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00713,F093,P0544,2026-01-04,EDU_SUSP,Suspension,Education,Education Management System,
+E00413,F055,P0309,2026-01-06,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £630
+E00325,F044,P0245,2026-01-07,HLT_SUBSTANCE,Adult substance misuse referral,Health,Drug & Alcohol Service,
+E00682,F090,P0524,2026-01-07,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Verbal argument, children present"
+E00031,F004,P0014,2026-01-09,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00604,F080,P0467,2026-01-09,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 13 times in last 4 weeks
+E00355,F047,P0264,2026-01-10,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 15 times in last 4 weeks
+E00033,F004,P0014,2026-01-11,HLT_SUBSTANCE,Adult substance misuse referral,Health,Drug & Alcohol Service,
+E00633,F084,P0490,2026-01-12,HLT_SUBSTANCE,Adult substance misuse referral,Health,Drug & Alcohol Service,
+E00079,F010,P0048,2026-01-13,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00717,F093,P0546,2026-01-13,EDU_SUSP,Suspension,Education,Education Management System,
+E00234,F032,P0178,2026-01-14,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 80.3% this term
+E00244,F033,P0184,2026-01-17,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),"Arrears £1,200 (9 weeks)"
+E00252,F035,P0195,2026-01-19,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Assault reported, partner arrested"
+E00043,F005,P0020,2026-01-21,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00470,F062,P0360,2026-01-21,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),Arrears £550 (10 weeks)
+E00209,F028,P0157,2026-01-22,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00464,F061,P0357,2026-01-22,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00229,F031,P0171,2026-01-24,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £583
+E00681,F090,P0526,2026-01-24,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00568,F074,P0435,2026-01-26,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00377,F050,P0280,2026-01-27,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 87.9% this term
+E00701,F092,P0536,2026-01-27,HSG_HOMELESS,Homelessness application,Housing,Housing Options (Jigsaw),
+E00203,F027,P0152,2026-01-28,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Ingestion of medication
+E00795,F016,P0067,2026-01-28,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Historic incident, perpetrator now in household of FF-013"
+E00584,F078,P0454,2026-01-31,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 16 times in last 4 weeks
+E00603,F080,P0463,2026-01-31,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £378
+E00290,F039,P0217,2026-02-02,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),"Arrears £1,600 (16 weeks)"
+E00737,F095,P0554,2026-02-02,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Third-party call, no crime recorded"
+E00420,F056,P0317,2026-02-03,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 18 times in last 4 weeks
+E00553,F073,P0425,2026-02-03,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00253,F035,P0195,2026-02-04,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Third-party call, no crime recorded"
+E00321,F043,P0242,2026-02-04,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00245,F033,P0184,2026-02-05,WEL_SANCTION,UC sanction or benefit cap applied,Welfare,DWP / Jobcentre Plus,Benefit cap applied (-£37/wk)
+E00369,F049,P0276,2026-02-06,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00469,F062,P0360,2026-02-07,HSG_TA_MOVE,TA move / out-of-borough placement,Housing,TA Management System,Moved to Bexley (out of borough)
+E00501,F066,P0379,2026-02-07,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),"Arrears £1,750 (9 weeks)"
+E00797,F085,P0118,2026-02-08,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Historic incident, perpetrator now in household of FF-021"
+E00236,F032,P0178,2026-02-09,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 11 times in last 4 weeks
+E00370,F049,P0272,2026-02-09,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00587,F078,P0451,2026-02-09,HLT_PERINATAL,Perinatal mental health referral,Health,Oxleas Perinatal,
+E00313,F042,P0236,2026-02-11,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00410,F055,P0309,2026-02-11,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £335
+E00011,F002,P0006,2026-02-12,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 11 times in last 4 weeks
+E00280,F037,P0206,2026-02-12,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00655,F086,P0498,2026-02-13,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00204,F027,P0149,2026-02-15,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Verbal argument, children present"
+E00411,F055,P0312,2026-02-15,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Burn (minor)
+E00662,F088,P0513,2026-02-16,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00725,F094,P0548,2026-02-19,HSG_HOMELESS,Homelessness application,Housing,Housing Options (Jigsaw),
+E00051,F006,P0024,2026-02-21,HSG_TA_MOVE,TA move / out-of-borough placement,Housing,TA Management System,Moved to Dartford (out of borough)
+E00502,F066,P0379,2026-02-21,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00243,F033,P0184,2026-02-24,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £280
+E00206,F027,P0151,2026-02-25,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00368,F049,P0275,2026-02-25,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 9 times in last 4 weeks
+E00205,F027,P0150,2026-02-26,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00030,F004,P0015,2026-02-27,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00770,F098,P0573,2026-02-28,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00286,F038,P0214,2026-03-01,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Head injury - fall
+E00049,F006,P0026,2026-03-04,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00287,F038,P0212,2026-03-04,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 12 times in last 4 weeks
+E00555,F073,P0426,2026-03-06,EDU_SUSP,Suspension,Education,Education Management System,
+E00678,F090,P0524,2026-03-08,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00750,F096,P0559,2026-03-13,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00363,F048,P0268,2026-03-14,HSG_TA_MOVE,TA move / out-of-borough placement,Housing,TA Management System,Moved to Barking & Dagenham (out of borough)
+E00334,F045,P0251,2026-03-16,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Fracture - wrist
+E00029,F004,P0014,2026-03-19,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00141,F020,P0111,2026-03-21,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00680,F090,P0523,2026-03-21,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00439,F058,P0333,2026-03-24,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Ingestion of medication
+E00312,F042,P0236,2026-03-25,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00232,F032,P0177,2026-03-26,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00336,F045,P0249,2026-03-26,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00041,F005,P0020,2026-03-29,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00241,F033,P0184,2026-04-04,HLT_SUBSTANCE,Adult substance misuse referral,Health,Drug & Alcohol Service,
+E00471,F062,P0360,2026-04-09,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00437,F058,P0332,2026-04-10,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00479,F063,P0367,2026-04-10,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00399,F053,P0295,2026-04-14,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00554,F073,P0423,2026-04-14,HSG_NOSP,Notice of Seeking Possession served,Housing,Tenancy & Revenue (Northgate),
+E00032,F004,P0014,2026-04-19,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00500,F066,P0380,2026-04-19,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),Breach of non-molestation order
+E00683,F090,P0525,2026-04-19,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 9 times in last 4 weeks
+E00435,F058,P0333,2026-04-20,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00282,F037,P0205,2026-04-24,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00414,F055,P0309,2026-04-24,WEL_SANCTION,UC sanction or benefit cap applied,Welfare,DWP / Jobcentre Plus,UC sanction - missed commitment
+E00635,F084,P0492,2026-04-24,HLT_IMMS,Missed childhood immunisations,Health,GP / Child Health Information System,6-in-1 dose 3 overdue
+E00222,F030,P0167,2026-04-26,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £371
+E00503,F066,P0380,2026-05-01,WEL_JOBLOSS,Job loss / new Universal Credit claim,Welfare,DWP / Jobcentre Plus,
+E00703,F092,P0539,2026-05-01,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 89.6% this term
+E00578,F076,P0443,2026-05-05,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00220,F030,P0167,2026-05-06,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £432
+E00228,F031,P0171,2026-05-06,WEL_JOBLOSS,Job loss / new Universal Credit claim,Welfare,DWP / Jobcentre Plus,
+E00586,F078,P0453,2026-05-06,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 84.4% this term
+E00652,F086,P0498,2026-05-06,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £463
+E00693,F091,P0532,2026-05-06,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00522,F069,P0397,2026-05-07,HSG_NOSP,Notice of Seeking Possession served,Housing,Tenancy & Revenue (Northgate),
+E00777,F099,P0574,2026-05-08,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00517,F068,P0389,2026-05-11,HSG_NOSP,Notice of Seeking Possession served,Housing,Tenancy & Revenue (Northgate),
+E00242,F033,P0184,2026-05-12,WEL_SANCTION,UC sanction or benefit cap applied,Welfare,DWP / Jobcentre Plus,UC sanction - missed commitment
+E00328,F044,P0246,2026-05-12,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 19 times in last 4 weeks
+E00521,F069,P0401,2026-05-12,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00776,F099,P0574,2026-05-12,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),"Arrears £2,300 (12 weeks)"
+E00255,F035,P0196,2026-05-13,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00443,F059,P0339,2026-05-15,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00127,F017,P0089,2026-05-17,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Assault reported, partner arrested"
+E00779,F099,P0577,2026-05-17,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 8 times in last 4 weeks
+E00062,F007,P0033,2026-05-18,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00221,F030,P0167,2026-05-18,WEL_JOBLOSS,Job loss / new Universal Credit claim,Welfare,DWP / Jobcentre Plus,
+E00438,F058,P0332,2026-05-18,HLT_IMMS,Missed childhood immunisations,Health,GP / Child Health Information System,6-in-1 dose 3 overdue
+E00552,F073,P0427,2026-05-19,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00345,F046,P0260,2026-05-20,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00129,F017,P0091,2026-05-22,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00442,F059,P0337,2026-05-22,HLT_SUBSTANCE,Adult substance misuse referral,Health,Drug & Alcohol Service,
+E00130,F017,P0088,2026-05-24,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00532,F070,P0405,2026-05-24,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),Arrears £550 (8 weeks)
+E00527,F070,P0405,2026-05-26,HSG_HOMELESS,Homelessness application,Housing,Housing Options (Jigsaw),
+E00726,F094,P0548,2026-05-26,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00430,F057,P0322,2026-05-27,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00128,F017,P0090,2026-05-30,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Third-party call, no crime recorded"
+E00256,F035,P0196,2026-05-30,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Ingestion of medication
+E00404,F054,P0303,2026-05-30,HLT_PERINATAL,Perinatal mental health referral,Health,Oxleas Perinatal,
+E00574,F075,P0436,2026-05-30,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00074,F009,P0045,2026-05-31,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Head injury - fall
+E00642,F085,P0493,2026-05-31,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),"Arrears £2,200 (10 weeks)"
+E00644,F085,P0495,2026-05-31,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00653,F086,P0500,2026-06-02,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 14 times in last 4 weeks
+E00659,F087,P0503,2026-06-02,HSG_NOSP,Notice of Seeking Possession served,Housing,Tenancy & Revenue (Northgate),
+E00061,F007,P0031,2026-06-03,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00528,F070,P0405,2026-06-03,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £149
+E00543,F072,P0416,2026-06-03,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Verbal argument, children present"
+E00594,F079,P0457,2026-06-06,HSG_HOMELESS,Homelessness application,Housing,Housing Options (Jigsaw),
+E00531,F070,P0405,2026-06-09,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),"Arrears £2,300 (13 weeks)"
+E00316,F043,P0241,2026-06-12,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00099,F014,P0070,2026-06-15,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00375,F050,P0278,2026-06-15,HSG_HOMELESS,Homelessness application,Housing,Housing Options (Jigsaw),
+E00046,F006,P0024,2026-06-16,HSG_TA_MOVE,TA move / out-of-borough placement,Housing,TA Management System,Moved to Barking & Dagenham (out of borough)
+E00359,F048,P0270,2026-06-16,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00015,F003,P0010,2026-06-18,EDU_SEVERE,Severe absence (<50% attendance),Education,School MIS / Education Management System,Attendance 42.6% this term
+E00264,F036,P0202,2026-06-18,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00098,F014,P0070,2026-06-19,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),"Arrears £1,750 (17 weeks)"
+E00231,F032,P0178,2026-06-19,EDU_SEVERE,Severe absence (<50% attendance),Education,School MIS / Education Management System,Attendance 38.6% this term
+E00708,F093,P0546,2026-06-19,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00542,F072,P0420,2026-06-20,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00666,F089,P0520,2026-06-20,EDU_SUSP,Suspension,Education,Education Management System,
+E00195,F027,P0148,2026-06-21,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Verbal argument, children present"
+E00247,F035,P0195,2026-06-21,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),Breach of non-molestation order
+E00248,F035,P0196,2026-06-21,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Burn (minor)
+E00427,F057,P0321,2026-06-21,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Assault reported, partner arrested"
+E00198,F027,P0149,2026-06-22,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Verbal argument, children present"
+E00459,F061,P0357,2026-06-22,EDU_SUSP,Suspension,Education,Education Management System,
+E00546,F073,P0423,2026-06-23,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00192,F026,P0146,2026-06-24,HLT_CAMHS,CAMHS referral,Health,CAMHS (Oxleas),
+E00005,F001,P0003,2026-06-25,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Fracture - wrist
+E00158,F022,P0124,2026-06-25,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Head injury - fall
+E00611,F081,P0473,2026-06-25,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 75.2% this term
+E00076,F010,P0051,2026-06-27,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 6 times in last 4 weeks
+E00263,F036,P0197,2026-06-27,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £367
+E00392,F053,P0295,2026-06-27,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),Arrears £900 (10 weeks)
+E00006,F001,P0003,2026-06-28,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Burn (minor)
+E00100,F014,P0071,2026-06-28,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Third-party call, no crime recorded"
+E00463,F061,P0356,2026-06-28,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Verbal argument, children present"
+E00649,F086,P0498,2026-06-28,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £273
+E00598,F080,P0469,2026-06-29,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00754,F097,P0568,2026-06-29,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Fracture - wrist
+E00497,F066,P0380,2026-07-01,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),Breach of non-molestation order
+E00518,F069,P0402,2026-07-02,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Burn (minor)
+E00131,F018,P0095,2026-07-03,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00145,F021,P0119,2026-07-03,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00304,F042,P0235,2026-07-03,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Assault reported, partner arrested"
+E00657,F087,P0506,2026-07-03,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 9 times in last 4 weeks
+E00190,F025,P0139,2026-07-04,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00059,F007,P0033,2026-07-05,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00087,F012,P0060,2026-07-05,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00520,F069,P0397,2026-07-05,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £619
+E00457,F061,P0358,2026-07-06,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 10 times in last 4 weeks
+E00132,F018,P0096,2026-07-07,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Ingestion of medication
+E00143,F021,P0116,2026-07-07,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),Arrears £900 (13 weeks)
+E00785,F100,P0582,2026-07-07,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00212,F029,P0163,2026-07-08,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 74.5% this term
+E00753,F097,P0566,2026-07-08,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00009,F002,P0004,2026-07-10,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00297,F041,P0231,2026-07-10,HLT_IMMS,Missed childhood immunisations,Health,GP / Child Health Information System,6-in-1 dose 3 overdue
+E00343,F046,P0259,2026-07-10,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00358,F048,P0270,2026-07-10,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 13 times in last 4 weeks
+E00374,F050,P0282,2026-07-11,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 8 times in last 4 weeks
+E00656,F087,P0505,2026-07-11,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 69.0% this term
+E00344,F046,P0257,2026-07-13,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),"Arrears £1,300 (19 weeks)"
+E00595,F079,P0457,2026-07-13,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00658,F087,P0505,2026-07-13,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 13 times in last 4 weeks
+E00790,F100,P0580,2026-07-13,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00342,F046,P0258,2026-07-14,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Verbal argument, children present"
+E00663,F089,P0517,2026-07-14,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00114,F016,P0085,2026-07-15,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00246,F034,P0189,2026-07-15,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00278,F037,P0206,2026-07-15,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),Breach of non-molestation order
+E00385,F051,P0287,2026-07-16,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00712,F093,P0543,2026-07-16,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 8 times in last 4 weeks
+E00551,F073,P0425,2026-07-17,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 72.5% this term
+E00596,F080,P0463,2026-07-17,WEL_JOBLOSS,Job loss / new Universal Credit claim,Welfare,DWP / Jobcentre Plus,
+E00541,F072,P0416,2026-07-18,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Verbal argument, children present"
+E00001,F001,P0002,2026-07-20,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00579,F077,P0446,2026-07-21,HLT_SUBSTANCE,Adult substance misuse referral,Health,Drug & Alcohol Service,
+E00152,F021,P0119,2026-07-22,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 11 times in last 4 weeks
+E00482,F064,P0371,2026-07-22,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Burn (minor)
+E00148,F021,P0118,2026-07-23,WEL_SANCTION,UC sanction or benefit cap applied,Welfare,DWP / Jobcentre Plus,UC sanction - missed commitment
+E00251,F035,P0195,2026-07-23,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00452,F060,P0345,2026-07-23,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00740,F096,P0559,2026-07-23,HSG_HOMELESS,Homelessness application,Housing,Housing Options (Jigsaw),
+E00391,F053,P0295,2026-07-24,HSG_TA_MOVE,TA move / out-of-borough placement,Housing,TA Management System,Moved to Barking & Dagenham (out of borough)
+E00020,F003,P0008,2026-07-27,HSG_NOSP,Notice of Seeking Possession served,Housing,Tenancy & Revenue (Northgate),
+E00651,F086,P0500,2026-07-27,HLT_IMMS,Missed childhood immunisations,Health,GP / Child Health Information System,6-in-1 dose 3 overdue
+E00093,F013,P0068,2026-07-28,HLT_CAMHS,CAMHS referral,Health,CAMHS (Oxleas),
+E00346,F046,P0257,2026-07-28,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00227,F031,P0171,2026-07-29,WEL_JOBLOSS,Job loss / new Universal Credit claim,Welfare,DWP / Jobcentre Plus,
+E00393,F053,P0295,2026-07-29,HSG_NOSP,Notice of Seeking Possession served,Housing,Tenancy & Revenue (Northgate),
+E00448,F060,P0345,2026-07-29,HSG_HOMELESS,Homelessness application,Housing,Housing Options (Jigsaw),
+E00581,F078,P0451,2026-07-29,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00675,F090,P0527,2026-07-29,HLT_IMMS,Missed childhood immunisations,Health,GP / Child Health Information System,MMR1 overdue
+E00292,F040,P0224,2026-07-30,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00120,F017,P0088,2026-07-31,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00137,F020,P0111,2026-07-31,HLT_IMMS,Missed childhood immunisations,Health,GP / Child Health Information System,Pre-school booster overdue
+E00160,F022,P0122,2026-08-01,HSG_NOSP,Notice of Seeking Possession served,Housing,Tenancy & Revenue (Northgate),
+E00186,F025,P0140,2026-08-01,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00306,F042,P0236,2026-08-01,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00350,F047,P0264,2026-08-03,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 18 times in last 4 weeks
+E00597,F080,P0463,2026-08-03,WEL_SANCTION,UC sanction or benefit cap applied,Welfare,DWP / Jobcentre Plus,Benefit cap applied (-£51/wk)
+E00614,F081,P0475,2026-08-03,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00289,F039,P0219,2026-08-04,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 98.2% this term
+E00774,F099,P0574,2026-08-04,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00002,F001,P0003,2026-08-05,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00217,F030,P0167,2026-08-05,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £567
+E00013,F003,P0008,2026-08-06,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £304
+E00170,F023,P0130,2026-08-06,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 17 times in last 4 weeks
+E00224,F031,P0171,2026-08-06,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £161
+E00739,F096,P0559,2026-08-06,HSG_NOSP,Notice of Seeking Possession served,Housing,Tenancy & Revenue (Northgate),
+E00150,F021,P0117,2026-08-07,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Verbal argument, children present"
+E00298,F041,P0231,2026-08-07,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00688,F091,P0530,2026-08-07,HLT_PERINATAL,Perinatal mental health referral,Health,Oxleas Perinatal,
+E00057,F007,P0028,2026-08-08,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00210,F029,P0163,2026-08-08,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 19 times in last 4 weeks
+E00694,F092,P0539,2026-08-09,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 10 times in last 4 weeks
+E00786,F100,P0582,2026-08-09,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 75.4% this term
+E00082,F011,P0057,2026-08-10,HLT_IMMS,Missed childhood immunisations,Health,GP / Child Health Information System,12-month boosters overdue
+E00144,F021,P0116,2026-08-10,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00349,F047,P0264,2026-08-11,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 6 times in last 4 weeks
+E00026,F004,P0014,2026-08-12,HLT_SUBSTANCE,Adult substance misuse referral,Health,Drug & Alcohol Service,
+E00599,F080,P0463,2026-08-12,WEL_SANCTION,UC sanction or benefit cap applied,Welfare,DWP / Jobcentre Plus,Benefit cap applied (-£48/wk)
+E00793,F076,P0014,2026-08-12,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),Incident at second address - same perpetrator known to F004
+E00112,F016,P0085,2026-08-13,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00161,F022,P0122,2026-08-13,HSG_NOSP,Notice of Seeking Possession served,Housing,Tenancy & Revenue (Northgate),
+E00381,F051,P0286,2026-08-14,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00440,F059,P0341,2026-08-15,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00615,F081,P0474,2026-08-15,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 6 times in last 4 weeks
+E00075,F009,P0043,2026-08-16,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00168,F023,P0130,2026-08-16,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Ingestion of medication
+E00669,F089,P0520,2026-08-16,POL_MISSING,Child reported missing,Police,MET Police (Merlin),"Missing overnight, returned after 26 hrs"
+E00743,F096,P0563,2026-08-16,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 16 times in last 4 weeks
+E00121,F017,P0091,2026-08-17,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00710,F093,P0545,2026-08-17,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00299,F041,P0231,2026-08-18,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00670,F089,P0521,2026-08-18,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00014,F003,P0008,2026-08-19,WEL_JOBLOSS,Job loss / new Universal Credit claim,Welfare,DWP / Jobcentre Plus,
+E00097,F014,P0070,2026-08-20,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00181,F025,P0140,2026-08-20,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00300,F041,P0228,2026-08-20,WEL_SANCTION,UC sanction or benefit cap applied,Welfare,DWP / Jobcentre Plus,UC sanction - missed commitment
+E00434,F058,P0333,2026-08-20,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00571,F075,P0438,2026-08-20,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Burn (minor)
+E00613,F081,P0471,2026-08-20,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00729,F095,P0554,2026-08-21,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00408,F055,P0312,2026-08-23,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00419,F056,P0315,2026-08-23,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00757,F098,P0573,2026-08-24,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Head injury - fall
+E00077,F010,P0048,2026-08-25,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00166,F023,P0128,2026-08-25,HSG_NOSP,Notice of Seeking Possession served,Housing,Tenancy & Revenue (Northgate),
+E00641,F085,P0495,2026-08-25,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Head injury - fall
+E00184,F025,P0139,2026-08-26,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £640
+E00403,F054,P0306,2026-08-26,HLT_CAMHS,CAMHS referral,Health,CAMHS (Oxleas),
+E00250,F035,P0195,2026-08-27,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00308,F042,P0235,2026-08-27,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00582,F078,P0453,2026-08-27,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 84.4% this term
+E00664,F089,P0517,2026-08-27,WEL_JOBLOSS,Job loss / new Universal Credit claim,Welfare,DWP / Jobcentre Plus,
+E00023,F003,P0008,2026-08-28,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00171,F023,P0130,2026-08-28,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 85.3% this term
+E00572,F075,P0437,2026-08-28,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00069,F009,P0044,2026-08-29,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00070,F009,P0043,2026-08-29,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £465
+E00433,F058,P0331,2026-08-29,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00003,F001,P0003,2026-08-30,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00060,F007,P0032,2026-08-30,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00185,F025,P0139,2026-08-30,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £302
+E00261,F036,P0198,2026-08-30,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00576,F076,P0444,2026-08-30,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00762,F098,P0572,2026-08-30,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00396,F053,P0295,2026-08-31,HSG_TA_MOVE,TA move / out-of-borough placement,Housing,TA Management System,Moved to Barking & Dagenham (out of borough)
+E00505,F067,P0385,2026-08-31,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 7 times in last 4 weeks
+E00631,F084,P0489,2026-09-02,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),Arrears £800 (16 weeks)
+E00600,F080,P0469,2026-09-03,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00134,F019,P0101,2026-09-04,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00169,F023,P0128,2026-09-04,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00219,F030,P0167,2026-09-04,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £449
+E00293,F040,P0224,2026-09-04,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Fracture - wrist
+E00667,F089,P0520,2026-09-04,EDU_SEVERE,Severe absence (<50% attendance),Education,School MIS / Education Management System,Attendance 36.9% this term
+E00758,F098,P0571,2026-09-04,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),"Arrears £1,750 (17 weeks)"
+E00028,F004,P0014,2026-09-05,HLT_SUBSTANCE,Adult substance misuse referral,Health,Drug & Alcohol Service,
+E00088,F012,P0063,2026-09-05,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Fracture - wrist
+E00583,F078,P0453,2026-09-05,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 84.4% this term
+E00668,F089,P0520,2026-09-06,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 17 times in last 4 weeks
+E00742,F096,P0563,2026-09-06,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 78.0% this term
+E00409,F055,P0310,2026-09-07,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00524,F070,P0405,2026-09-08,HSG_TA_MOVE,TA move / out-of-borough placement,Housing,TA Management System,Moved to Barking & Dagenham (out of borough)
+E00536,F071,P0414,2026-09-09,HLT_IMMS,Missed childhood immunisations,Health,GP / Child Health Information System,12-month boosters overdue
+E00271,F037,P0205,2026-09-10,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Verbal argument, children present"
+E00673,F090,P0526,2026-09-10,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00081,F011,P0056,2026-09-11,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 7 times in last 4 weeks
+E00163,F022,P0124,2026-09-11,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 89.0% this term
+E00275,F037,P0206,2026-09-11,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00623,F082,P0479,2026-09-11,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00295,F041,P0229,2026-09-12,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00695,F092,P0536,2026-09-12,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),"Arrears £2,350 (13 weeks)"
+E00674,F090,P0524,2026-09-13,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Verbal argument, children present"
+E00172,F023,P0128,2026-09-14,HSG_TA_MOVE,TA move / out-of-borough placement,Housing,TA Management System,Moved to Lewisham (out of borough)
+E00698,F092,P0539,2026-09-14,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 17 times in last 4 weeks
+E00283,F038,P0216,2026-09-15,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Fracture - wrist
+E00519,F069,P0397,2026-09-15,HSG_NOSP,Notice of Seeking Possession served,Housing,Tenancy & Revenue (Northgate),
+E00550,F073,P0425,2026-09-17,EDU_CME,Child missing education,Education,Education Management System,
+E00640,F085,P0493,2026-09-17,HSG_NOSP,Notice of Seeking Possession served,Housing,Tenancy & Revenue (Northgate),
+E00018,F003,P0008,2026-09-19,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),Arrears £700 (18 weeks)
+E00272,F037,P0207,2026-09-19,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00508,F067,P0383,2026-09-19,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00115,F016,P0085,2026-09-20,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00384,F051,P0287,2026-09-20,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00406,F054,P0306,2026-09-20,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 74.4% this term
+E00686,F091,P0530,2026-09-20,HSG_TA_MOVE,TA move / out-of-borough placement,Housing,TA Management System,Moved to Bexley (out of borough)
+E00720,F093,P0544,2026-09-20,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 68.6% this term
+E00039,F005,P0020,2026-09-21,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00194,F026,P0146,2026-09-21,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 89.5% this term
+E00230,F031,P0173,2026-09-21,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 85.1% this term
+E00348,F047,P0264,2026-09-21,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00647,F085,P0496,2026-09-21,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 86.8% this term
+E00016,F003,P0010,2026-09-22,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 8 times in last 4 weeks
+E00273,F037,P0206,2026-09-22,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00351,F047,P0266,2026-09-22,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00560,F073,P0426,2026-09-22,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 74.2% this term
+E00157,F022,P0123,2026-09-23,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00423,F057,P0323,2026-09-23,POL_MISSING,Child reported missing,Police,MET Police (Merlin),"Missing overnight, returned after 18 hrs"
+E00676,F090,P0524,2026-09-23,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),Breach of non-molestation order
+E00178,F023,P0128,2026-09-24,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00183,F025,P0139,2026-09-24,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £604
+E00260,F036,P0198,2026-09-24,WEL_SANCTION,UC sanction or benefit cap applied,Welfare,DWP / Jobcentre Plus,Benefit cap applied (-£66/wk)
+E00783,F099,P0577,2026-09-24,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 86.8% this term
+E00107,F014,P0072,2026-09-25,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 82.6% this term
+E00610,F081,P0471,2026-09-25,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00622,F082,P0480,2026-09-25,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Third-party call, no crime recorded"
+E00288,F038,P0212,2026-09-26,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 89.9% this term
+E00460,F061,P0358,2026-09-26,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00474,F063,P0366,2026-09-26,WEL_SANCTION,UC sanction or benefit cap applied,Welfare,DWP / Jobcentre Plus,Benefit cap applied (-£64/wk)
+E00476,F063,P0365,2026-09-26,WEL_SANCTION,UC sanction or benefit cap applied,Welfare,DWP / Jobcentre Plus,UC sanction - missed commitment
+E00225,F031,P0171,2026-09-27,WEL_SANCTION,UC sanction or benefit cap applied,Welfare,DWP / Jobcentre Plus,Benefit cap applied (-£48/wk)
+E00303,F041,P0228,2026-09-27,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00331,F045,P0250,2026-09-27,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),Breach of non-molestation order
+E00564,F074,P0435,2026-09-27,HLT_IMMS,Missed childhood immunisations,Health,GP / Child Health Information System,12-month boosters overdue
+E00661,F087,P0506,2026-09-27,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 79.3% this term
+E00019,F003,P0008,2026-09-28,HSG_TA_MOVE,TA move / out-of-borough placement,Housing,TA Management System,Moved to Barking & Dagenham (out of borough)
+E00514,F068,P0392,2026-09-28,HLT_IMMS,Missed childhood immunisations,Health,GP / Child Health Information System,MMR1 overdue
+E00549,F073,P0427,2026-09-28,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00063,F007,P0030,2026-09-29,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 88.4% this term
+E00239,F033,P0185,2026-09-29,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00356,F047,P0264,2026-09-30,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 69.8% this term
+E00064,F007,P0031,2026-10-01,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 87.4% this term
+E00156,F021,P0119,2026-10-01,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 89.6% this term
+E00535,F071,P0412,2026-10-01,HLT_PERINATAL,Perinatal mental health referral,Health,Oxleas Perinatal,
+E00416,F055,P0312,2026-10-02,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 88.9% this term
+E00569,F074,P0433,2026-10-02,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 75.2% this term
+E00575,F076,P0443,2026-10-02,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00592,F079,P0457,2026-10-02,HSG_HOMELESS,Homelessness application,Housing,Housing Options (Jigsaw),
+E00462,F061,P0357,2026-10-03,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Ingestion of medication
+E00182,F025,P0141,2026-10-04,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00337,F045,P0252,2026-10-04,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 83.9% this term
+E00763,F098,P0571,2026-10-04,HLT_PERINATAL,Perinatal mental health referral,Health,Oxleas Perinatal,
+E00058,F007,P0028,2026-10-05,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00162,F022,P0122,2026-10-05,HSG_NOSP,Notice of Seeking Possession served,Housing,Tenancy & Revenue (Northgate),
+E00291,F040,P0224,2026-10-05,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Head injury - fall
+E00454,F060,P0350,2026-10-05,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 85.6% this term
+E00696,F092,P0539,2026-10-05,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 89.6% this term
+E00706,F092,P0536,2026-10-05,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00096,F014,P0073,2026-10-06,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00721,F093,P0545,2026-10-06,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 83.9% this term
+E00593,F079,P0457,2026-10-07,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00400,F053,P0300,2026-10-08,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 81.7% this term
+E00606,F080,P0463,2026-10-08,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00036,F005,P0020,2026-10-09,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Head injury - fall
+E00167,F023,P0128,2026-10-09,HSG_HOMELESS,Homelessness application,Housing,Housing Options (Jigsaw),
+E00360,F048,P0268,2026-10-09,HSG_TA_MOVE,TA move / out-of-borough placement,Housing,TA Management System,Moved to Barking & Dagenham (out of borough)
+E00638,F084,P0489,2026-10-09,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00665,F089,P0517,2026-10-09,WEL_JOBLOSS,Job loss / new Universal Credit claim,Welfare,DWP / Jobcentre Plus,
+E00373,F050,P0278,2026-10-10,HSG_TA_MOVE,TA move / out-of-borough placement,Housing,TA Management System,Moved to Bexley (out of borough)
+E00458,F061,P0356,2026-10-10,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00711,F093,P0542,2026-10-10,HLT_SUBSTANCE,Adult substance misuse referral,Health,Drug & Alcohol Service,
+E00760,F098,P0571,2026-10-10,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),Breach of non-molestation order
+E00772,F098,P0571,2026-10-10,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00111,F016,P0084,2026-10-12,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00215,F029,P0163,2026-10-12,EDU_SUSP,Suspension,Education,Education Management System,
+E00258,F036,P0197,2026-10-12,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £551
+E00467,F061,P0357,2026-10-13,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 70.9% this term
+E00307,F042,P0234,2026-10-14,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),Breach of non-molestation order
+E00329,F045,P0252,2026-10-14,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00684,F090,P0523,2026-10-14,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00341,F046,P0260,2026-10-15,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00540,F072,P0418,2026-10-15,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Fracture - wrist
+E00609,F080,P0468,2026-10-16,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 87.4% this term
+E00523,F070,P0405,2026-10-17,HSG_TA_MOVE,TA move / out-of-borough placement,Housing,TA Management System,Moved to Dartford (out of borough)
+E00055,F007,P0033,2026-10-18,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Head injury - fall
+E00159,F022,P0123,2026-10-18,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Verbal argument, children present"
+E00608,F080,P0467,2026-10-18,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 84.6% this term
+E00338,F045,P0253,2026-10-19,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 83.2% this term
+E00773,F098,P0572,2026-10-19,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 84.7% this term
+E00525,F070,P0408,2026-10-20,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00722,F093,P0546,2026-10-20,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 73.7% this term
+E00782,F099,P0576,2026-10-20,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 81.7% this term
+E00547,F073,P0423,2026-10-21,HSG_HOMELESS,Homelessness application,Housing,Housing Options (Jigsaw),
+E00347,F046,P0259,2026-10-22,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 88.9% this term
+E00372,F050,P0278,2026-10-22,HSG_NOSP,Notice of Seeking Possession served,Housing,Tenancy & Revenue (Northgate),
+E00629,F083,P0488,2026-10-22,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00135,F019,P0102,2026-10-23,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 17 times in last 4 weeks
+E00719,F093,P0543,2026-10-23,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 74.3% this term
+E00744,F096,P0563,2026-10-23,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Fracture - wrist
+E00054,F007,P0033,2026-10-24,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00122,F017,P0091,2026-10-24,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00486,F064,P0369,2026-10-24,HSG_TA_MOVE,TA move / out-of-borough placement,Housing,TA Management System,Moved to Lewisham (out of borough)
+E00792,F100,P0583,2026-10-24,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 84.0% this term
+E00095,F014,P0070,2026-10-25,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00226,F031,P0171,2026-10-25,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £502
+E00383,F051,P0287,2026-10-25,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Head injury - fall
+E00394,F053,P0295,2026-10-25,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00475,F063,P0365,2026-10-25,WEL_SANCTION,UC sanction or benefit cap applied,Welfare,DWP / Jobcentre Plus,UC sanction - missed commitment
+E00639,F085,P0496,2026-10-25,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 8 times in last 4 weeks
+E00196,F027,P0150,2026-10-26,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00259,F036,P0202,2026-10-26,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00607,F080,P0465,2026-10-26,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 88.5% this term
+E00685,F091,P0532,2026-10-27,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00034,F004,P0015,2026-10-28,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 89.8% this term
+E00402,F054,P0305,2026-10-28,EDU_PEX,Permanent exclusion,Education,Education Management System,
+E00468,F062,P0360,2026-10-28,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00515,F068,P0391,2026-10-28,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 15 times in last 4 weeks
+E00697,F092,P0536,2026-10-28,HSG_NOSP,Notice of Seeking Possession served,Housing,Tenancy & Revenue (Northgate),
+E00424,F057,P0321,2026-10-29,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00672,F089,P0520,2026-10-29,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 79.0% this term
+E00147,F021,P0118,2026-10-30,HLT_SUBSTANCE,Adult substance misuse referral,Health,Drug & Alcohol Service,
+E00149,F021,P0116,2026-10-30,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),"Arrears £2,250 (18 weeks)"
+E00151,F021,P0119,2026-10-30,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 8 times in last 4 weeks
+E00426,F057,P0321,2026-10-30,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Third-party call, no crime recorded"
+E00565,F074,P0434,2026-10-30,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 12 times in last 4 weeks
+E00699,F092,P0536,2026-10-30,HSG_TA_MOVE,TA move / out-of-borough placement,Housing,TA Management System,Moved to Dartford (out of borough)
+E00305,F042,P0234,2026-10-31,HLT_SUBSTANCE,Adult substance misuse referral,Health,Drug & Alcohol Service,
+E00506,F067,P0383,2026-10-31,HSG_TA_MOVE,TA move / out-of-borough placement,Housing,TA Management System,Moved to Barking & Dagenham (out of borough)
+E00591,F079,P0457,2026-10-31,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),"Arrears £1,500 (13 weeks)"
+E00709,F093,P0542,2026-10-31,HLT_SUBSTANCE,Adult substance misuse referral,Health,Drug & Alcohol Service,
+E00208,F028,P0157,2026-11-01,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00296,F041,P0229,2026-11-01,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Verbal argument, children present"
+E00340,F046,P0258,2026-11-01,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Verbal argument, children present"
+E00461,F061,P0357,2026-11-01,EDU_CME,Child missing education,Education,Education Management System,
+E00047,F006,P0024,2026-11-02,HSG_TA_MOVE,TA move / out-of-borough placement,Housing,TA Management System,Moved to Bexley (out of borough)
+E00504,F066,P0379,2026-11-02,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00027,F004,P0015,2026-11-03,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00432,F057,P0324,2026-11-03,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 86.0% this term
+E00545,F072,P0419,2026-11-03,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 89.1% this term
+E00648,F086,P0500,2026-11-03,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00707,F092,P0539,2026-11-03,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 89.6% this term
+E00422,F057,P0324,2026-11-04,EDU_SEVERE,Severe absence (<50% attendance),Education,School MIS / Education Management System,Attendance 33.7% this term
+E00732,F095,P0554,2026-11-04,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00045,F006,P0026,2026-11-05,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00262,F036,P0201,2026-11-05,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00407,F055,P0309,2026-11-05,WEL_JOBLOSS,Job loss / new Universal Credit claim,Welfare,DWP / Jobcentre Plus,
+E00734,F095,P0555,2026-11-05,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00146,F021,P0119,2026-11-06,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00421,F057,P0324,2026-11-06,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00431,F057,P0323,2026-11-06,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 74.2% this term
+E00548,F073,P0423,2026-11-06,HSG_HOMELESS,Homelessness application,Housing,Housing Options (Jigsaw),
+E00004,F001,P0001,2026-11-07,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00035,F005,P0020,2026-11-07,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 7 times in last 4 weeks
+E00139,F020,P0110,2026-11-07,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 19 times in last 4 weeks
+E00361,F048,P0270,2026-11-07,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00417,F056,P0317,2026-11-07,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 9 times in last 4 weeks
+E00660,F087,P0505,2026-11-07,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 69.0% this term
+E00689,F091,P0530,2026-11-07,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Assault reported, partner arrested"
+E00731,F095,P0554,2026-11-07,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00092,F012,P0062,2026-11-08,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 82.1% this term
+E00124,F017,P0090,2026-11-08,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Third-party call, no crime recorded"
+E00025,F004,P0015,2026-11-09,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 19 times in last 4 weeks
+E00687,F091,P0531,2026-11-09,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Verbal argument, children present"
+E00752,F096,P0563,2026-11-09,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 78.0% this term
+E00113,F016,P0085,2026-11-10,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Burn (minor)
+E00123,F017,P0090,2026-11-10,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00238,F033,P0184,2026-11-10,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £596
+E00428,F057,P0323,2026-11-10,POL_MISSING,Child reported missing,Police,MET Police (Merlin),"Missing overnight, returned after 29 hrs"
+E00561,F074,P0433,2026-11-10,EDU_DSL,School DSL safeguarding concern,Education,School DSL / MASH,
+E00024,F003,P0010,2026-11-11,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 71.6% this term
+E00237,F032,P0178,2026-11-11,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 80.3% this term
+E00362,F048,P0270,2026-11-11,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 19 times in last 4 weeks
+E00446,F059,P0340,2026-11-11,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 77.5% this term
+E00483,F064,P0371,2026-11-11,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Head injury - fall
+E00728,F095,P0554,2026-11-11,HSG_HOMELESS,Homelessness application,Housing,Housing Options (Jigsaw),
+E00401,F054,P0307,2026-11-12,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00455,F061,P0357,2026-11-12,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 15 times in last 4 weeks
+E00472,F063,P0365,2026-11-12,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),"Arrears £1,500 (10 weeks)"
+E00730,F095,P0554,2026-11-12,HSG_HOMELESS,Homelessness application,Housing,Housing Options (Jigsaw),
+E00048,F006,P0026,2026-11-13,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 19 times in last 4 weeks
+E00447,F059,P0342,2026-11-13,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 70.8% this term
+E00487,F064,P0371,2026-11-13,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 8 times in last 4 weeks
+E00761,F098,P0572,2026-11-13,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00507,F067,P0383,2026-11-14,HLT_PERINATAL,Perinatal mental health referral,Health,Oxleas Perinatal,
+E00214,F029,P0163,2026-11-15,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 74.5% this term
+E00197,F027,P0149,2026-11-16,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00211,F029,P0163,2026-11-16,EDU_SUSP,Suspension,Education,Education Management System,
+E00017,F003,P0008,2026-11-17,WEL_LIFT,LIFT: household income shortfall,Welfare,LIFT (Policy in Practice),Monthly shortfall £107
+E00165,F022,P0124,2026-11-17,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 89.0% this term
+E00265,F036,P0198,2026-11-18,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00315,F042,P0236,2026-11-18,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 87.1% this term
+E00563,F074,P0432,2026-11-18,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00759,F098,P0571,2026-11-18,HSG_HOMELESS,Homelessness application,Housing,Housing Options (Jigsaw),
+E00218,F030,P0167,2026-11-19,WEL_JOBLOSS,Job loss / new Universal Credit claim,Welfare,DWP / Jobcentre Plus,
+E00249,F035,P0195,2026-11-19,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Assault reported, partner arrested"
+E00382,F051,P0286,2026-11-19,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Verbal argument, children present"
+E00562,F074,P0432,2026-11-19,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Verbal argument, children present"
+E00199,F027,P0149,2026-11-20,POL_ARREST,Arrest of household adult,Police,MET Police (CRIS),
+E00498,F066,P0380,2026-11-20,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00650,F086,P0500,2026-11-20,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00071,F009,P0045,2026-11-22,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Fracture - wrist
+E00513,F068,P0389,2026-11-22,HSG_TA_MOVE,TA move / out-of-borough placement,Housing,TA Management System,Moved to Bexley (out of borough)
+E00590,F078,P0453,2026-11-22,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 84.4% this term
+E00751,F096,P0562,2026-11-22,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 84.0% this term
+E00138,F020,P0107,2026-11-23,HLT_PERINATAL,Perinatal mental health referral,Health,Oxleas Perinatal,
+E00223,F030,P0169,2026-11-23,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 89.0% this term
+E00445,F059,P0339,2026-11-23,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 89.9% this term
+E00516,F068,P0389,2026-11-23,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),"Arrears £2,000 (11 weeks)"
+E00559,F073,P0425,2026-11-23,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 72.5% this term
+E00612,F081,P0475,2026-11-23,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00733,F095,P0555,2026-11-23,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 91.9% this term
+E00277,F037,P0207,2026-11-24,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00794,F007,P0195,2026-11-24,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),Incident at second address - same perpetrator known to F035
+E00352,F047,P0264,2026-11-25,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 10 times in last 4 weeks
+E00380,F051,P0286,2026-11-25,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Verbal argument, children present"
+E00456,F061,P0357,2026-11-25,EDU_SEVERE,Severe absence (<50% attendance),Education,School MIS / Education Management System,Attendance 43.4% this term
+E00473,F063,P0366,2026-11-25,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00526,F070,P0409,2026-11-25,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Fracture - wrist
+E00379,F050,P0280,2026-11-26,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 87.9% this term
+E00499,F066,P0379,2026-11-26,HLT_PERINATAL,Perinatal mental health referral,Health,Oxleas Perinatal,
+E00453,F060,P0348,2026-11-28,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 84.6% this term
+E00727,F094,P0550,2026-11-28,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 84.7% this term
+E00775,F099,P0574,2026-11-28,HSG_ARREARS,Rent arrears over 8 weeks,Housing,Tenancy & Revenue (Northgate),"Arrears £1,050 (16 weeks)"
+E00037,F005,P0020,2026-11-29,HLT_IMMS,Missed childhood immunisations,Health,GP / Child Health Information System,12-month boosters overdue
+E00200,F027,P0149,2026-11-29,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Assault reported, partner arrested"
+E00276,F037,P0206,2026-11-29,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Third-party call, no crime recorded"
+E00339,F046,P0259,2026-11-29,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00357,F048,P0268,2026-11-29,HSG_TA,Placed in temporary accommodation,Housing,TA Management System,
+E00125,F017,P0091,2026-11-30,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00179,F023,P0130,2026-11-30,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 85.3% this term
+E00425,F057,P0322,2026-11-30,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00444,F059,P0338,2026-11-30,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 73.4% this term
+E00213,F029,P0163,2026-12-01,EDU_CME,Child missing education,Education,Education Management System,
+E00216,F029,P0163,2026-12-01,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 74.5% this term
+E00570,F074,P0434,2026-12-01,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 75.0% this term
+E00405,F054,P0305,2026-12-02,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 76.7% this term
+E00484,F064,P0371,2026-12-02,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00485,F064,P0371,2026-12-02,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00781,F099,P0575,2026-12-02,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 85.2% this term
+E00191,F026,P0146,2026-12-03,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 13 times in last 4 weeks
+E00690,F091,P0532,2026-12-03,SC_MASH,MASH contact - no further action,Children's Services,Liquidlogic (LCS),
+E00791,F100,P0582,2026-12-03,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 75.4% this term
+E00418,F056,P0315,2026-12-04,HLT_AMH,Adult mental health referral,Health,GP / Oxleas NHS,
+E00784,F100,P0580,2026-12-04,HSG_NOSP,Notice of Seeking Possession served,Housing,Tenancy & Revenue (Northgate),
+E00038,F005,P0020,2026-12-05,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 16 times in last 4 weeks
+E00274,F037,P0206,2026-12-05,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Assault reported, partner arrested"
+E00395,F053,P0295,2026-12-05,HSG_HOMELESS,Homelessness application,Housing,Housing Options (Jigsaw),
+E00621,F081,P0473,2026-12-05,EDU_ABSENCE,Persistent absence (<90% attendance),Education,School MIS / Education Management System,Attendance 75.2% this term
+E00741,F096,P0559,2026-12-05,HSG_NOSP,Notice of Seeking Possession served,Housing,Tenancy & Revenue (Northgate),
+E00279,F037,P0207,2026-12-06,HLT_AE,Child A&E attendance (injury),Health,NHS A&E (Queen Elizabeth Hospital),Burn (minor)
+E00533,F071,P0414,2026-12-06,HLT_HV_MISSED,Missed health visitor review,Health,0-19 Health Service (SystmOne),
+E00056,F007,P0028,2026-12-07,POL_DA,Domestic abuse incident notified,Police,MET Police (CRIS / Operation Encompass),"Assault reported, partner arrested"
+E00080,F011,P0056,2026-12-07,HLT_CAMHS,CAMHS referral,Health,CAMHS (Oxleas),
+E00330,F045,P0253,2026-12-07,EDU_LATE,Lateness pattern reported to MASH,Education,School DSL / MASH,Late 14 times in last 4 weeks
+E00534,F071,P0413,2026-12-07,HLT_SUBSTANCE,Adult substance misuse referral,Health,Drug & Alcohol Service,

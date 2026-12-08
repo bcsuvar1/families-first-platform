@@ -1,0 +1,42 @@
+id,type,name,ward,lat,lng
+O001,Primary school,Riverside Primary,Woolwich Arsenal,51.49017,0.07232
+O002,Primary school,Thameside Primary,Eltham Town & Avery Hill,51.44584,0.07427
+O003,Primary school,Brookhill Primary,Woolwich Common,51.48044,0.05944
+O004,Primary school,Hornfair Primary,Thamesmead Moorings,51.49703,0.09449
+O005,Primary school,Peninsula Primary,Eltham Park & Progress,51.4559,0.06498
+O006,Primary school,Eltham Green Primary,Shooters Hill,51.46669,0.06944
+O007,Primary school,Plumstead Manor Primary,Shooters Hill,51.46802,0.06751
+O008,Primary school,Moorings Primary,Greenwich Creekside,51.48036,-0.02424
+O009,Primary school,Ferryview Primary,Eltham Page,51.45019,0.04447
+O010,Primary school,Kidbrooke Park Primary,East Greenwich,51.48379,0.00853
+O011,Primary school,Common Lane Primary,Charlton Village & Riverside,51.48556,0.03313
+O012,Primary school,Dockyard Primary,Kidbrooke Park,51.46062,0.03895
+O013,Secondary school,Woolwich Academy,"Mottingham, Coldharbour & New Eltham",51.43572,0.06054
+O014,Secondary school,Thamesmead Community College,Kidbrooke Village & Sutcliffe,51.45997,0.02201
+O015,Secondary school,Shooters Hill High,Woolwich Arsenal,51.49321,0.07347
+O016,Secondary school,Eltham Hill Academy,Thamesmead Moorings,51.49565,0.09487
+O017,Secondary school,Greenwich Creek School,Woolwich Common,51.47737,0.05698
+O018,Secondary school,Charlton Park Academy,Charlton Hornfair,51.48113,0.04402
+O019,Nursery,Little Acorns Nursery,Kidbrooke Village & Sutcliffe,51.46117,0.0253
+O020,Nursery,Bright Steps Nursery,Kidbrooke Park,51.45798,0.03461
+O021,Nursery,Rainbow Tree Pre-school,Woolwich Common,51.4776,0.06319
+O022,Nursery,Dockside Day Nursery,Woolwich Arsenal,51.48993,0.0713
+O023,GP practice,Woolwich Riverside Medical Centre,Shooters Hill,51.46987,0.06477
+O024,GP practice,Plumstead Health Practice,Kidbrooke Village & Sutcliffe,51.46112,0.02808
+O025,GP practice,Thamesmead Surgery,Woolwich Dockyard,51.49134,0.05577
+O026,GP practice,Eltham Park Medical Group,Blackheath Westcombe,51.47187,0.01151
+O027,GP practice,Greenwich Creek Practice,Greenwich Peninsula,51.49641,0.00184
+O028,GP practice,Charlton Village Surgery,Thamesmead Moorings,51.49976,0.09722
+O029,GP practice,Abbey Wood Family Practice,Woolwich Arsenal,51.4925,0.07369
+O030,Family Hub,Woolwich Best Start Family Hub,Woolwich Common,51.47986,0.05557
+O031,Family Hub,Thamesmead Best Start Family Hub,Thamesmead Moorings,51.49534,0.10135
+O032,Family Hub,Eltham Best Start Family Hub,Eltham Page,51.44923,0.04837
+O033,Family Hub,Greenwich Best Start Family Hub,Greenwich Creekside,51.47807,-0.0187
+O034,TA provider,Harbour House (TA hostel),Woolwich Arsenal,51.49167,0.07477
+O035,TA provider,Ferry Approach Annexe (TA),Woolwich Dockyard,51.48883,0.05394
+O036,TA provider,Thamesview Lodge (TA),Thamesmead Moorings,51.49903,0.10247
+O037,TA provider,Eltham Hill Court (TA),Eltham Page,51.44692,0.04274
+O038,TA provider,Bexleyheath nightly-let (TA),Bexley (out of borough),51.457,0.139
+O039,TA provider,Dartford B&B (TA),Dartford (out of borough),51.446,0.218
+O040,TA provider,Lewisham annexe (TA),Lewisham (out of borough),51.4626,-0.0115
+O041,TA provider,Barking self-contained (TA),Barking & Dagenham (out of borough),51.539,0.081
