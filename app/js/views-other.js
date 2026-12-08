@@ -18,6 +18,7 @@
   const reg = { q: '', level: '', ward: '', sort: 'score' };
   V.families = function (main, params) {
     if (params.level) reg.level = params.level;
+    if (params.ward != null) reg.ward = params.ward;
     const A = FF.assessAll();
     const acts = FF.actionsByFam();
     let rows = D.families.filter((f) => (!reg.level || f.level === reg.level) && (!reg.ward || f.ward === reg.ward) &&

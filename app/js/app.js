@@ -35,6 +35,7 @@
   sel.onchange = () => { FF.state.viewAs = sel.value || null; FF.save(); FF.toast(sel.value ? `Viewing as ${FF.staff[sel.value].name}` : 'Viewing as strategic lead'); route(); };
 
   document.getElementById('asof').innerHTML = `Data as at <b>${FF.fmt(D.meta.today)}</b>`;
+  document.getElementById('tour-replay').onclick = () => FF.startTour && FF.startTour();
   document.getElementById('reset-demo').onclick = () => { if (confirm('Clear all actions, updates and rule changes made in this demo?')) FF.resetDemo(); };
 
   let rT;

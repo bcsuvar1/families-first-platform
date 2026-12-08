@@ -8,11 +8,13 @@ Double-click `app/index.html`. It runs in any modern browser with no install or 
 
 Changes you make in the demo are saved only in your browser: allocating actions, posting updates and tuning rules. Use **Reset demo changes** in the sidebar to clear them.
 
+A short guided tour runs the first time someone opens the app. **Take the tour** in the sidebar replays it. Add `?tour=N` to the URL to open it at step N, or `?notour` to suppress it.
+
 ## What's in it
 
 | Layer | Page | What it does |
 |---|---|---|
-| Oversight | **KPI overview** | Phase 1 indicators: front door (NFA, re-referrals, timeliness), Family Help pathways (step-up/down, FGDM), safeguarding mix (CIN, CP, kinship), education, workforce and prevention. It also shows inflow/outflow, ethnicity disproportionality and a ward table. Filter by ward or ethnicity. |
+| Oversight | **KPI overview** | A scorecard of the Phase 1 indicators against target: front door, Family Help pathways, safeguarding and care, education, workforce and prevention. **Click any measure** to see what it means, its trend since launch, the wards involved and the underlying families, children or actions, each linked to the case. It also shows monthly flow, ethnicity disproportionality and wards. Filter by ward or ethnicity. |
 | Oversight | **Borough map** | Families by priority band or level of need, with temporary accommodation, Family Hubs and schools as layers. |
 | Prevention | **Prioritisation** | A ranked queue for every family with an explainable score. Filters cover emerging families (not yet known), support gaps (need exceeds the current level), rising signals and unactioned flags. Recommended actions can be allocated in one click to a suggested owner, based on team capacity. |
 | Prevention | **Support actions** | The multi-agency task portal. It lists tasks by priority, shows status and owner, and lets partners report back. |
